@@ -1,6 +1,6 @@
 {
-  "name": "BE A DRIVER Clients",
-  "short_name": "BE A DRIVER Clients",
+  "name": "BE A DRIVER C",
+  "short_name": "BE A DRIVER C",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
