@@ -1,13 +1,13 @@
 {
-  "name": "BE A DRIVER",
-  "short_name": "BE A DRIVER",
+  "name": "BE A DRIVER Clients",
+  "short_name": "BE A DRIVER Clients",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#ffffff",
-  "lang": "ar",
-  "dir": "rtl",
+  "lang": "en",
+  "dir": "ltr",
   "icons": [
     { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
     { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
